@@ -5,6 +5,7 @@ import Login from './Pages/auth/login';
 import Register from './Pages/auth/register';
 import Contact from './Pages/contact';
 import Team from './Pages/team';
+import Produk from './components/shared/Produk/Produk';
 
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
             <Route path="register" element={<Register />} />
             <Route path="contact" element={<Contact />} />
             <Route path="team" element={<Team />} />
+            <Route path="produk" element={<Produk />} />
           </Routes>
         </BrowserRouter>
     </div>
